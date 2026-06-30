@@ -9,8 +9,7 @@
     <meta name="description" content="Brechó As Marias é um brechó online que oferece roupas e acessórios de segunda mão com qualidade e estilo.">
     <meta name="keywords" content="brechó, roupas de segunda mão, moda sustentável, roupas usadas, acessórios usados, moda de luxo, marcas de grife">
    
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <link rel="stylesheet" href="css-documents/style.css">
 </head>
 
 <body>
@@ -24,10 +23,13 @@
         <nav id="menu">
             <ul>
                 <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Sobre</a></li>
                 <li><a href="contato.html">Contato</a></li>
-                <li><a href="fornecer.html">Seja Fornecedor</a></li>
+                <li><a href="cadastro-fornecedor.html">Seja Fornecedor</a></li>
                 <li><a href="cadastro.html">Cadastre-se</a></li>
+                <li><a href="carrinho.html">
+                    <img id="icone-carrinho" src="img_brecho/icone_carrinho-removebg-preview.png" alt="Ícone Carrinho de Compras">
+                </a></li>
             </ul>
         </nav>
     </header>
@@ -35,55 +37,85 @@
 
 <div class="itens">
 
-    <div class="title_item">Tênis Preto</div>
-    <img src="img_brecho/tenispreto.jpeg" alt="Tênis Preto" class="img_item">
-    <div class="price">R$ 50,00</div>
+    <div class="item">
+        <div class="title_item">Tênis Preto</div>
+        <img src="img_brecho/tenispreto.jpeg" alt="Tênis Preto" class="img_item">
+        <div class="price">R$ 50,00</div>
+        <button onclick="adicionarCarrinho('Tênis Preto', 50.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Jaqueta de Couro</div>
-    <img src="img_brecho/jaqueta.jpeg" alt="Jaqueta Diesel" class="img_item">
-    <div class="price">R$ 300,00</div>
+    <div class="item">
+        <div class="title_item">Jaqueta de Couro</div>
+        <img src="img_brecho/jaqueta.jpeg" alt="Jaqueta Diesel" class="img_item">
+        <div class="price">R$ 300,00</div>
+        <button onclick="adicionarCarrinho('Jaqueta de Couro', 300.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Sapatilhas Brancas</div>
-    <img src="img_brecho/sapatilhasbrancas.jpeg" alt="Saptilhas Brancas" class="img_item">
-    <div class="price">R$ 80,00</div>
+    <div class="item">
+        <div class="title_item">Sapatilhas Brancas</div>
+        <img src="img_brecho/sapatilhasbrancas.jpeg" alt="Saptilhas Brancas" class="img_item">
+        <div class="price">R$ 80,00</div>
+        <button onclick="adicionarCarrinho('Sapatilhas Brancas', 80.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Tênis Adidas Navy</div>
-    <img src="img_brecho/tenisadidasnavy.jpeg" alt="Adidas Navy" class="img_item">
-    <div class="price">R$ 250,00</div>
+    <div class="item">
+        <div class="title_item">Tênis Adidas Navy</div>
+        <img src="img_brecho/tenisadidasnavy.jpeg" alt="Adidas Navy" class="img_item">
+        <div class="price">R$ 250,00</div>
+        <button onclick="adicionarCarrinho('Tênis Adidas Navy', 250.00)">Adicionar ao Carrinho</button>
+    </div>
     
-    <div class="title_item">Vestido Cinza</div>
-    <img src="img_brecho/vestidocinza.jpeg" alt="Vestido Cinza" class="img_item">
-    <div class="price">R$ 120,00</div>
+    <div class="item">
+        <div class="title_item">Vestido Cinza</div>
+        <img src="img_brecho/vestidocinza.jpeg" alt="Vestido Cinza" class="img_item">
+        <div class="price">R$ 120,00</div>
+        <button onclick="adicionarCarrinho('Vestido Cinza', 120.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Bolsa Xadrez</div>
-    <img src="img_brecho/bolsaxadrez.jpeg" alt="Bolsa Xadrez" class="img_item">
-    <div class="price">R$ 180,00</div>
+    <div class="item">
+        <div class="title_item">Bolsa Xadrez</div>
+        <img src="img_brecho/bolsaxadrez.jpeg" alt="Bolsa Xadrez" class="img_item">
+        <div class="price">R$ 180,00</div>
+        <button onclick="adicionarCarrinho('Bolsa Xadrez', 180.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Bolsa Vinho</div>
-    <img src="img_brecho/bolsavinho.jpeg" alt="Bolsa Vinho" class="img_item">
-    <div class="price">R$ 250,00</div>
+    <div class="item">
+        <div class="title_item">Bolsa Vinho</div>
+        <img src="img_brecho/bolsavinho.jpeg" alt="Bolsa Vinho" class="img_item">
+        <div class="price">R$ 250,00</div>
+        <button onclick="adicionarCarrinho('Bolsa Vinho', 250.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Camisa Qaudriculada Masculina</div>
-    <img src="img_brecho/camisaquadriculadamasc.jpeg" alt="Camisa quadriculada masculina" class="img_item">
-    <div class="price">R$ 50,00</div>
+    <div class="item">
+        <div class="title_item">Camisa Qaudriculada Masculina</div>
+        <img src="img_brecho/camisaquadriculadamasc.jpeg" alt="Camisa quadriculada masculina" class="img_item">
+        <div class="price">R$ 50,00</div>
+        <button onclick="adicionarCarrinho('Camisa Qaudriculada Masculina', 50.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Cropped Branco</div>
-    <img src="img_brecho/croppedbranco.jpeg" alt="Cropped branco" class="img_item">
-    <div class="price">R$ 60,00</div>
+    <div class="item">
+        <div class="title_item">Cropped Branco</div>
+        <img src="img_brecho/croppedbranco.jpeg" alt="Cropped branco" class="img_item">
+        <div class="price">R$ 60,00</div>
+        <button onclick="adicionarCarrinho('Cropped Branco', 60.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Salto Alto Verde</div>
-    <img src="img_brecho/saltoaltoverde.jpeg" alt="Salto Alto Verde" class="img_item">
-    <div class="price">R$ 50,00</div>
+    <div class="item">
+        <div class="title_item">Salto Alto Verde</div>
+        <img src="img_brecho/saltoaltoverde.jpeg" alt="Salto Alto Verde" class="img_item">
+        <div class="price">R$ 50,00</div>
+        <button onclick="adicionarCarrinho('Salto Alto Verde', 50.00)">Adicionar ao Carrinho</button>
+    </div>
 
-    <div class="title_item">Camisa Social Masculina</div>
-    <img src="img_brecho/camisasocialmasc.jpeg" alt="Camisa Social Masculina" class="img_item">
-    <div class="price">R$ 30,00</div>
-
-
-
+    <div class="item">
+        <div class="title_item">Camisa Social Masculina</div>
+        <img src="img_brecho/camisasocialmasc.jpeg" alt="Camisa Social Masculina" class="img_item">
+        <div class="price">R$ 30,00</div>
+        <button onclick="adicionarCarrinho('Camisa Social Masculina', 30.00)">Adicionar ao Carrinho</button>
+    </div>
 
 </div>
 
-
+    <script src="script.js"></script>
 </body>
 </html>

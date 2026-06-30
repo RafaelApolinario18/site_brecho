@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Fornecedor</title>
+    <link rel="stylesheet" href="css-documents/style.css">
+</head>
+<body>
+
+    <header id="cabecalho">
+        <div class="logo">
+            <img src="img_brecho/logo.enc" alt="Logo Brechó As Marias">
+        </div>
+        <nav>
+            <a href="index.html">Início</a>  
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <h1>Cadastre-se</h1>
+
+        <form id="cadastro-fornecedor">
+        
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" placeholder="Marileide Genuino" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="fone" placeholder="81 9-86754291" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="mail" placeholder="brechoasmarias@gmail.com" required>
+
+            <label for="cnpj">CNPJ</label>
+            <input type="text" id="cnpj" placeholder="00000000000000" maxlength="14"
+             minlength="14" required>
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" placeholder="********" minlength="8" required>
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
